@@ -1,7 +1,7 @@
 {
   "name": "the-shift-night-protocol",
   "productName": "The Shift - Night Protocol",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Juego de terror 3D: guardia de seguridad nocturno",
   "author": "Nightwatch",
   "main": "electron/main.js",
