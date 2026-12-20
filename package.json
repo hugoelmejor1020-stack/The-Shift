@@ -22,7 +22,13 @@
     "directories": { "output": "dist" },
     "files": ["electron/**", "www/**", "package.json"],
     "win": { "target": ["nsis", "portable"] },
-    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true },
-    "artifactName": "TheShift-${version}-${target}.${ext}"
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "TheShift-${version}-Setup.${ext}"
+    },
+        "portable": {
+      "artifactName": "TheShift-${version}-portable.${ext}"
+    }
   }
 }
