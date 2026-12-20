@@ -1,0 +1,28 @@
+{
+  "name": "the-shift-night-protocol",
+  "productName": "The Shift - Night Protocol",
+  "version": "1.0.0",
+  "description": "Juego de terror 3D: guardia de seguridad nocturno",
+  "author": "Nightwatch",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.nightwatch.theshift",
+    "productName": "The Shift - Night Protocol",
+    "directories": { "output": "dist" },
+    "files": ["electron/**", "www/**", "package.json"],
+    "win": { "target": ["nsis", "portable"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true },
+    "artifactName": "TheShift-${version}-${target}.${ext}"
+  }
+}
